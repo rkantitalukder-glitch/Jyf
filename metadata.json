@@ -1,0 +1,6 @@
+{
+  "name": "MetaTask",
+  "description": "4-tab parallel WebView automation suite with per-account MAC/fingerprint rotation, isolated cookies, tempmail.plus OTP polling, RFC 6238 TOTP 2FA, and XLSX vault export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

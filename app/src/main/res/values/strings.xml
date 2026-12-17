@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MetaTask</string>
+    <string name="app_subtitle">4-Tab Glass Automation Matrix</string>
+    <string name="tab_run">Run</string>
+    <string name="tab_wipe">Wipe</string>
+    <string name="tab_zoom">Zoom</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_download_xlsx">Download XLSX</string>
+    <string name="btn_delete_vault">Delete Vault</string>
+</resources>
